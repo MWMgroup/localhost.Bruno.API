@@ -1,0 +1,21 @@
+meta {
+  name: 查詢 - [外部查詢] - 以完整地址查詢郵遞區號
+  type: http
+  seq: 8
+}
+
+get {
+  url: https://zip5.5432.tw/zip5json.py?adrs=苗栗縣頭屋鄉尖豐路
+  body: none
+  auth: none
+}
+
+params:query {
+  adrs: 苗栗縣頭屋鄉尖豐路
+  ~adrs: 台中市北屯區太順東街8號9F之1
+  ~adrs: 桃園市復興鄉三民路一段120號12樓
+}
+
+settings {
+  encodeUrl: true
+}

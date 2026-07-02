@@ -1,0 +1,26 @@
+meta {
+  name: 修改 - 銷售群組
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"DDC88D9E-157B-477D-97C3-2080C29FA255",
+    "ssbCNAME":"萌科學訂購(改)",
+    "memo":"這裡是 html 資訊與內容 - 更新",
+    "boxCount":2,
+    "boxQty":24,
+    "userID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

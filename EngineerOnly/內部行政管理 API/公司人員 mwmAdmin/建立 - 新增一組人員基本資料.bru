@@ -1,0 +1,41 @@
+meta {
+  name: 建立 - 新增一組人員基本資料
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/mwmAdmin/userinsert
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "deptUNID":"D15D51ED-D621-F111-88C2-48F17FC26F81",
+    "cname":"王小明",
+    "ename":"kj;lkj;kljl;",
+    "sname":"小明",
+    "gender":1,
+    "birth":"1976/01/30",
+    "identityType":false,
+    "identityCode":"A111111",
+    "cityTEL":"(02) - 12345678",
+    "mobilePhone":"0912-345-678",
+    "email":"example@email.com",
+    "zipCode":"100",
+    "city":"台北市",
+    "area":"中正區",
+    "address":"○○路○段○號",
+    "emyContact":"王大明",
+    "emyContactPhone":"0922-111-222",
+    "emyContactRelation":"父子",
+    "emyContactPhone2":"",
+    "memo":"備註說明文字",
+    "operatorID":"pocheng"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,30 @@
+meta {
+  name: 新增 - 新增 "主要單位" 資料
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{APIURL}}api/mwmDEPT/insert
+  body: json
+  auth: inherit
+}
+
+params:query {
+  ~searchText: 會計部
+}
+
+body:json {
+  {
+      "code": "1234",
+      "cname": "資訊部3",
+      "sname": "資訊部3",
+      "secondaryID": 0,
+      "operatorID": "POCHENG",
+      "memo":"AAAAA"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

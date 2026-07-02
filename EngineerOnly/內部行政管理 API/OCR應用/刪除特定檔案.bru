@@ -1,0 +1,19 @@
+meta {
+  name: 刪除特定檔案
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{APIURL}}api/DirectoryFiles/Delete?path=己經分析結果/11503(221)/PDF_To_orderInfo.json
+  body: none
+  auth: inherit
+}
+
+params:query {
+  path: 己經分析結果/11503(221)/PDF_To_orderInfo.json
+}
+
+settings {
+  encodeUrl: true
+}

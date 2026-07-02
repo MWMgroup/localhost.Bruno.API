@@ -1,0 +1,21 @@
+meta {
+  name: 刪除 - 特定功能清單
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{APIURL}}api/FunMenu/delete
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "primaryID": 87
+  }
+}
+
+settings {
+  encodeUrl: true
+}

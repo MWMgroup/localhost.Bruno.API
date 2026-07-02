@@ -1,0 +1,19 @@
+meta {
+  name: 查詢-出納結帳-取得訂單統計資料
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{APIURL}}api/Cashier/BillingProductStats?BillID=11506001
+  body: none
+  auth: inherit
+}
+
+params:query {
+  BillID: 11506001
+}
+
+settings {
+  encodeUrl: true
+}

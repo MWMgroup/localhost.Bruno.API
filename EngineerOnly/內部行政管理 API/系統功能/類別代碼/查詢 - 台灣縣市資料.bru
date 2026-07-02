@@ -1,0 +1,21 @@
+meta {
+  name: 查詢 - 台灣縣市資料
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/sysPARA/TaiwanCityArea?city=臺中市&area=null&address=null
+  body: none
+  auth: inherit
+}
+
+params:query {
+  city: 臺中市
+  area: null
+  address: null
+}
+
+settings {
+  encodeUrl: true
+}

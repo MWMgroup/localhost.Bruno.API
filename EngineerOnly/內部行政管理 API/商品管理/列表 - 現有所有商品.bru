@@ -1,0 +1,23 @@
+meta {
+  name: 列表 - 現有所有商品
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/Products/list?pageNumber=1&pageSize=100
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 100
+  ~unid: 3258433E-F36B-1410-8059-0037FAAAFE78
+  ~Query: B1401
+  ~ShippingType: 3A58433E-F36B-1410-8059-0037FAAAFE78
+}
+
+settings {
+  encodeUrl: true
+}

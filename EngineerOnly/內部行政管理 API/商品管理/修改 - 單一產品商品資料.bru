@@ -1,0 +1,31 @@
+meta {
+  name: 修改 - 單一產品商品資料
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{APIURL}}api/Products/singleRecordUpdate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid": "FB4ED754-8B26-F111-88C3-48F17FC26F81",
+    "code": "A010003",
+    "applyCode": "BB1",
+    "cName": "幼兒月刊 BB 版",
+    "remark": "備註(最多 250 字)",
+    "productCost": {
+      "Pricelist_internal": 24800,
+      "Price_Selling": 22800,
+      "Price_unit": 18000,
+      "Price_Business": 15000
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,22 @@
+meta {
+  name: 經銷商-單位-列表查詢
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/DealerDEPT/Querylist?pageNumber=1&pageSize=10&searchText=整合行銷&unid=B1AFE16B-7522-F111-88C2-48F17FC26F81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 10
+  searchText: 整合行銷
+  unid: B1AFE16B-7522-F111-88C2-48F17FC26F81
+}
+
+settings {
+  encodeUrl: true
+}

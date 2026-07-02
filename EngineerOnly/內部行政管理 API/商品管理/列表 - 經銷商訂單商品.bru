@@ -1,0 +1,19 @@
+meta {
+  name: 列表 - 經銷商訂單商品
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/Products/Query?Products=訂單管理-經銷商商品訂購
+  body: none
+  auth: inherit
+}
+
+params:query {
+  Products: 訂單管理-經銷商商品訂購
+}
+
+settings {
+  encodeUrl: true
+}

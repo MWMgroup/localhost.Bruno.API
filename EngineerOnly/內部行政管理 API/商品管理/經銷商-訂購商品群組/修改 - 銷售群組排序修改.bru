@@ -1,0 +1,23 @@
+meta {
+  name: 修改 - 銷售群組排序修改
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/GroupOrderByupd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"2019433E-F36B-1410-805D-0037FAAAFE78",
+    "orderBy":1,
+    "userID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

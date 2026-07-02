@@ -1,0 +1,52 @@
+meta {
+  name: 修改 - 單一人員基本資料
+  type: http
+  seq: 5
+}
+
+put {
+  url: {{APIURL}}api/mwmAdmin/userupdate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+              "unid": "C355433E-F36B-1410-8059-0037FAAAFE78",
+              "deptUNID": "D15D51ED-D621-F111-88C2-48F17FC26F81",
+              "cname": "王小明33333",
+              "ename": "fefe",
+              "sname": "小明",
+              "gender": 1,
+              "birth": "1976-01-30",
+              "zipCode": "100",
+              "city": "台"
+              "area": "中正區",
+              "address": "○○路○段○號",
+              "identityType": false,
+              "identityTypeValues": "台灣身分",
+              "identityCode": "A123456789",
+              "cityTEL": "(02) - 12345678",
+              "mobilePhone": "0912-345-678",
+              "email": "example@email.com",
+              "emyContact": "王大明",
+              "emyContactPhone": "0922-111-222",
+              "emyContactPhone2": "AFEFEEEEEE",
+              "emyContactRelation": "父子",
+              "memo": "備註說明文字3333",
+              "isDELLock": 0,
+              "nowDateTime": "2026-05-22T06:34:26.607",
+              "nowUserID": "syskeyin",
+              "updDatetime": "2026-05-22T11:47:38.680",
+              "updUserID": "aaaa",
+              "dept": {
+                  "cname": null,
+                  "sname": null,
+                  "master": null
+              }
+          }
+}
+
+settings {
+  encodeUrl: true
+}

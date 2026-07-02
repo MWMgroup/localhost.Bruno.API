@@ -1,0 +1,25 @@
+meta {
+  name: 新增 - 銷售群組
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "ssbCNAME":"萌科學訂購2",
+    "memo":"這裡是 html 資訊與內容",
+    "boxCount":1,
+    "boxQty":12,
+    "userID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

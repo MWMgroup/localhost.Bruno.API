@@ -1,0 +1,23 @@
+meta {
+  name: 查詢 - 以經銷商尋找業務人員
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/DealerPortal/Sales/Query?pageNumber=1&pageSize=100&unid=B1AFE16B-7522-F111-88C2-48F17FC26F81&deptunid=551A433E-F36B-1410-805D-0037FAAAFE78
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 100
+  unid: B1AFE16B-7522-F111-88C2-48F17FC26F81
+  deptunid: 551A433E-F36B-1410-805D-0037FAAAFE78
+  ~search: 吳
+}
+
+settings {
+  encodeUrl: true
+}

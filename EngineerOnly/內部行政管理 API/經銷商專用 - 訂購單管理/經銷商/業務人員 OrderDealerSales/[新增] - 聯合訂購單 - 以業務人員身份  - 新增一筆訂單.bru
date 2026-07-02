@@ -1,0 +1,192 @@
+meta {
+  name: [新增] - 聯合訂購單 - 以業務人員身份  - 新增一筆訂單
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{APIURL}}api/OrderDealerSales/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid": "3972d858-3933-4669-9123-a38ccb753291",
+    "nowDateTime": "2026-06-22 02:43:17",
+    "updDateTime": "2026-06-22 02:43:17",
+    "userID": "15719563",
+    "dealer_UNID": "B1AFE16B-7522-F111-88C2-48F17FC26F81",
+    "dealerSales_UNID": "2EBE6499-002D-F111-88C4-48F17FC26F81",
+    "Consumer_Type": "27D2AEBD-9426-F111-88C3-48F17FC26F81",
+    "code": "0712155",
+    "cname": "測試用",
+    "sname": "",
+    "companyID": "",
+    "personInCharge": null,
+    "city": "新北市",
+    "area": "汐止區",
+    "zipCode": "221038",
+    "address": "新台五路一段243巷3號4樓",
+    "cityTel": "",
+    "cityFax": null,
+    "phone": "",
+    "homePhone": "",
+    "mobile": "0938882132",
+    "email": "pochengtaiwan@gmail.com",
+    "isVip": false,
+    "vipCode": "",
+    "birthday": "2026-06-09",
+    "orderDateTime": "2026-06-22",
+    "memo": "備註範例",
+    "moneyMemo": "付款相關說明",
+    "paymentMethod": "",
+    "totalPaymentAmount": "60800",
+    "showConfirmedAmount": true,
+    "confirmedAmountLabel": "新增前再三確定，當本週訂單送交給總社後將無法再修改!!",
+    "confirmedAmount": "0",
+    "confirmedAmountSettingTitle": "fsdafsd",
+    "products": [
+      {
+        "unid": "D4E7CA29-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0001",
+        "cname": "國語週刊基礎版",
+        "calculation": 0,
+        "serveralYears": "2",
+        "serveralissues": "104",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "9000",
+        "reSubscriber": true,
+        "reSubscriberValues": "0712152",
+        "waitSend": true,
+        "waitSendMonth": "6",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      },
+      {
+        "unid": "EBEDAF30-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0002",
+        "cname": "國語週刊小學版",
+        "calculation": 0,
+        "serveralYears": "2",
+        "serveralissues": "104",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "9000",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": true,
+        "waitSendMonth": "3",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      },
+      {
+        "unid": "FB4ED754-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0003",
+        "cname": "幼兒月刊 BB 版",
+        "calculation": 1,
+        "serveralYears": "0",
+        "serveralissues": "0",
+        "periodFrom": "0",
+        "periodTo": "0",
+        "periodTotal": "0",
+        "price": "0",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": true,
+        "waitSendMonth": "5",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": {
+          "mainKey": "1-24",
+          "totalMoney": 24800,
+          "splitAmount1": 18000,
+          "splitAmount2": 6800,
+          "batches": [
+            {
+              "isFirstBatch": true,
+              "settingKey": "1-6",
+              "deliveryRocYear": "115/01/30"
+            },
+            {
+              "isFirstBatch": false,
+              "settingKey": "1-12",
+              "deliveryRocYear": "116/01/30"
+            },
+            {
+              "isFirstBatch": false,
+              "settingKey": "1-24",
+              "deliveryRocYear": "117/01/30"
+            }
+          ]
+        }
+      },
+      {
+        "unid": "98FE8C9A-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0004",
+        "cname": "幼兒月刊幼幼版",
+        "calculation": 0,
+        "serveralYears": "1",
+        "serveralissues": "12",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "4500",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": true,
+        "waitSendMonth": "5",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      },
+      {
+        "unid": "9BFE8C9A-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0007",
+        "cname": "美語ABC",
+        "calculation": 0,
+        "serveralYears": "1.5",
+        "serveralissues": "18",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "6750",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": true,
+        "waitSendMonth": "2",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      },
+      {
+        "unid": "152EE7BD-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0008",
+        "cname": "美語天地",
+        "calculation": 0,
+        "serveralYears": "1.5",
+        "serveralissues": "18",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "6750",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": true,
+        "waitSendMonth": "3",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

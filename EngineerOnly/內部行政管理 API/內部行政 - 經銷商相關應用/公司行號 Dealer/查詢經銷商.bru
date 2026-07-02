@@ -1,0 +1,22 @@
+meta {
+  name: 查詢經銷商
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/Dealer/Query?pageNumber=1&pageSize=10
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 10
+  ~searchText: 國語週刊
+  ~searchText: 4C18433E-F36B-1410-8057-0037FAAAFE78
+}
+
+settings {
+  encodeUrl: true
+}

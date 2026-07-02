@@ -1,0 +1,23 @@
+meta {
+  name: 新增 - 銷售群組產品
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/productsAdd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "products_UNID":"8579423C-AB22-F111-88C2-48F17FC26F81",
+    "pdssb_UNID":"CEF202D8-FDA2-405D-983A-935264FEE2BD",
+    "userID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

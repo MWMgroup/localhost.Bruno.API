@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 取得使用者登入資訊
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{APIURL}}api/mwmDealer/userlogin/view?loginUNID=0493DF84-79F6-4333-93A6-11AC611F2A9C
+  body: none
+  auth: inherit
+}
+
+params:query {
+  loginUNID: 0493DF84-79F6-4333-93A6-11AC611F2A9C
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: 刪除 - 單位 資料
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/mwmDEPT/del
+  body: json
+  auth: inherit
+}
+
+params:query {
+  ~searchText: 會計部
+}
+
+body:json {
+  {
+    "unid":"fd00348b-1886-4617-8786-f2be02fe5f25"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

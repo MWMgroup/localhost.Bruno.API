@@ -1,0 +1,25 @@
+meta {
+  name: 修改 - 登入帳號密碼
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{APIURL}}api/mwmAdmin/userloginIDpwdUPD
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "UNID":"D15D51ED-D621-F111-88C2-48F17FC26F81",
+      "loginID":"pocheng",
+      "loginPWD":"ee8fe1f39ddccea858894cde0ac1061f68dee67d970e1eba3a78c309ad2cc2a1",
+      "operatorID":"pocheng",
+      "servicetype":"1"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,54 @@
+meta {
+  name: 修改 - 業務人員
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{APIURL}}api/DealerSales/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "dealerUNID": "B1AFE16B-7522-F111-88C2-48F17FC26F81",
+    "salesUNID": "C688D12E-BF54-4486-A02D-14F55A36ED4F",
+    "deptUNID": "CE91433E-F36B-1410-805C-0037FAAAFE78",
+    "cname": "吳烔佑",
+    "sname": "烔佑",
+    "ename": "英文姓名",
+    "code": "11111",
+    "jobTitle": "業務人員",
+    "contactType": "C67B5905-4023-F111-88C2-48F17FC26F81",
+    "region": "",
+    "managerUNID": null,
+    "gender": 0,
+    "birth": "2007-01-30",
+    "zipCode": "222001",
+    "city": "新北市",
+    "area": "深坑區",
+    "address": "北深路三段243巷",
+    "roleUNID": "B891433E-F36B-1410-805C-0037FAAAFE78",
+    "identityType": 0,
+    "identityID": "身分證",
+    "cityTel": "市內電話",
+    "mobile": "手機電話",
+    "email": "連絡信箱",
+    "emyContact": "緊急姓名",
+    "emyContactPhone": "緊急電話",
+    "emyContactPhone2": "緊急連絡電話",
+    "emyContactRelation": "緊急關係",
+    "remark": "備註說明",
+    "isManager": true,
+    "isActive": false,
+    "isResign": true,
+    "resignDate": "2026-01-30",
+    "resignReason": "離職原因",
+    "operatorID": "15719563"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

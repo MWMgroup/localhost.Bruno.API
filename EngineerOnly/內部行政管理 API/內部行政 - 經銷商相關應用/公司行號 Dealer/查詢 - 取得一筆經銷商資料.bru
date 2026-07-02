@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 取得一筆經銷商資料
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{APIURL}}api/Dealer/view?ID=b1afe16b-7522-f111-88c2-48f17fc26f81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ID: b1afe16b-7522-f111-88c2-48f17fc26f81
+}
+
+settings {
+  encodeUrl: true
+}

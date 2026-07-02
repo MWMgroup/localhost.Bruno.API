@@ -1,0 +1,35 @@
+meta {
+  name: 建立經銷商
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{APIURL}}api/Dealer/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"7a3a4741-343d-421f-a931-f32a62d3da46",
+    "nowDateTime":"2026-04-13 12:43:51",
+    "updDateTime":"2026-04-13 12:43:51",
+    "userID":"pocheng",
+    "code":"65465",
+    "cname":"測試用的1",
+    "sname":"123455",
+    "companyID":"6545465465",
+    "personInCharge":"入公司名稱",
+    "city":"臺北市",
+    "area":"大同區",
+    "address":"入公司名稱",
+    "cityTel":"456456456465",
+    "cityFax":"6545645646",
+    "memo":"備註備註備註備註備註備註備註備註"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

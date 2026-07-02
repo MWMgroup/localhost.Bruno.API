@@ -1,0 +1,25 @@
+meta {
+  name: 查詢 - 類別查詢
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/Para/Query?name=產品價格選擇
+  body: none
+  auth: inherit
+}
+
+params:query {
+  name: 產品價格選擇
+  ~name: 舊訂單產品類型
+  ~name: 出納-收款方式
+  ~name: 產品類型
+  ~name: 系統功能清單-角色
+  ~name: 經銷商功能清單-角色
+  ~name: 內部訂單-國別
+}
+
+settings {
+  encodeUrl: true
+}

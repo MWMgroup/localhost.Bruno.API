@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 指定銷售群組內所有產品列表
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/productsView?unid=CEF202D8-FDA2-405D-983A-935264FEE2BD
+  body: none
+  auth: inherit
+}
+
+params:query {
+  unid: CEF202D8-FDA2-405D-983A-935264FEE2BD
+}
+
+settings {
+  encodeUrl: true
+}

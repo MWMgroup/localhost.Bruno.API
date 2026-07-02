@@ -1,0 +1,15 @@
+meta {
+  name: 列出所有經銷商業務人員
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/Dealer/list
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

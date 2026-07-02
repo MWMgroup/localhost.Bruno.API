@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 單一資料
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{APIURL}}api/Products/view?unid=8d79423c-ab22-f111-88c2-48f17fc26f81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  unid: 8d79423c-ab22-f111-88c2-48f17fc26f81
+}
+
+settings {
+  encodeUrl: true
+}

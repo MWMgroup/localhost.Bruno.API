@@ -1,0 +1,15 @@
+meta {
+  name: 清除所有經銷商資料
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/Dealer/clearALL
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

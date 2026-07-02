@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 取得功能清單 - 麵包屑
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{APIURL}}api/FunMenu/Breadcrumb?name=oleOrderQuery
+  body: json
+  auth: inherit
+}
+
+params:query {
+  name: oleOrderQuery
+}
+
+settings {
+  encodeUrl: true
+}

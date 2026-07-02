@@ -1,0 +1,26 @@
+meta {
+  name: 管理者 - 登入 - 帳號密碼來登入
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{APIURL}}api/mwmAdmin/Login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+     "loginID":"pocheng",
+     "loginPWD":"ee8fe1f39ddccea858894cde0ac1061f68dee67d970e1eba3a78c309ad2cc2a1",
+     "deviceType":"Desktop",
+     "userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+     "IPAddress":"::ffff:127.0.0.1",
+     "serviceType":"0" //0 = 國語週刊同仁 , 1=經銷商
+  }
+}
+
+settings {
+  encodeUrl: true
+}

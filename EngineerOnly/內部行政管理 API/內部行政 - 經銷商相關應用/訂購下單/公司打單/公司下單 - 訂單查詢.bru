@@ -1,0 +1,23 @@
+meta {
+  name: 公司下單 - 訂單查詢
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/OrderInternal/Query?pageNumber=1&pageSize=10&searchText=P533840&orderBy=updDateTime&orderDir=DESC
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 10
+  searchText: P533840
+  orderBy: updDateTime
+  orderDir: DESC
+}
+
+settings {
+  encodeUrl: true
+}

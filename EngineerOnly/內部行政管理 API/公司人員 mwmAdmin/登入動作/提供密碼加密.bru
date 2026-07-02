@@ -1,0 +1,22 @@
+meta {
+  name: 提供密碼加密
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/mwmAdmin/pwdEncryption
+  body: json
+  auth: inherit
+}
+
+body:json {
+    {
+      "password": "bGnhB37DJfa8FU"
+    }
+  
+}
+
+settings {
+  encodeUrl: true
+}

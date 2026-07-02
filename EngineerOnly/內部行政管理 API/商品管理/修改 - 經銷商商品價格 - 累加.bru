@@ -1,0 +1,50 @@
+meta {
+  name: 修改 - 經銷商商品價格 - 累加
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerSavePriceAmount
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"D4E7CA29-8B26-F111-88C3-48F17FC26F81",
+    "operatorID":"admin",
+    "calculation":0,
+    "overrides":[
+      {
+        "year":1.0,
+        "installments":52,
+        "perunit":4500
+      },
+      {
+        "year":1.5,
+        "installments":78,
+        "perunit":6750
+      },
+      {
+        "year":2.0,
+        "installments":104,
+        "perunit":9000
+      },
+      {
+        "year":2.5,
+        "installments":130,
+        "perunit":11250
+      },
+      {
+        "year":12.5,
+        "installments":650,
+        "perunit":56250
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

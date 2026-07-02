@@ -1,0 +1,22 @@
+meta {
+  name: [查詢] - 以日期區間查詢訂單
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/Cashier/QueryDateRange?pageNumber=1&pageSize=100&dealer_unid=B1AFE16B-7522-F111-88C2-48F17FC26F81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 100
+  dealer_unid: B1AFE16B-7522-F111-88C2-48F17FC26F81
+  ~DateTimeRange: 2026/06/01~2026/06/30
+}
+
+settings {
+  encodeUrl: true
+}

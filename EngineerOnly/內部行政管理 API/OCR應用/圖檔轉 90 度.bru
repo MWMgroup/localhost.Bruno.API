@@ -1,0 +1,25 @@
+meta {
+  name: 圖檔轉 90 度
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/DirectoryFiles/Rotate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "path": "己經分析結果/11447-710/DD819096.PNG",
+      "direction": "left",
+      "degrees": 90
+  }
+  
+  
+}
+
+settings {
+  encodeUrl: true
+}

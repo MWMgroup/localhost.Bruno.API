@@ -1,0 +1,28 @@
+meta {
+  name: 經銷商-單位-新增
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{APIURL}}api/DealerDEPT/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "dealer_UNID": "0E3D5C8A-1234-F111-88C3-48F17FC26F81",
+    "code": "123433",
+    "cname": "整合行銷部",
+    "sname": "行銷部",
+    "orderBy": 0,
+    "memo": "備註說明,最多 800 字",
+    "nowUserID": "admin",
+    "operatorID": "admin"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

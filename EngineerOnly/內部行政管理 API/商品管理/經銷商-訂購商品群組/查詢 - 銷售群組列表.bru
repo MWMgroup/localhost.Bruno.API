@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 銷售群組列表
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/view?unid=2819433E-F36B-1410-805D-0037FAAAFE78
+  body: none
+  auth: inherit
+}
+
+params:query {
+  unid: 2819433E-F36B-1410-805D-0037FAAAFE78
+}
+
+settings {
+  encodeUrl: true
+}

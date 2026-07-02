@@ -1,0 +1,101 @@
+meta {
+  name: [新增] - 聯合訂購單 - 以業務人員身份  -  修改訂單
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{APIURL}}api/OrderDealerSales/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  	{
+    "unid": "ab0d6384-1dc7-44f2-bd7f-44221b70f97d",
+    "nowDateTime": "2026-06-09 11:42:03",
+    "updDateTime": "2026-06-09 11:42:03",
+    "userID": "15719563",
+    "dealer_UNID": "B1AFE16B-7522-F111-88C2-48F17FC26F81",
+    "dealerSales_UNID": "485326EB-EE5A-4B05-938F-CBF620E1C4DA",
+    "Consumer_Type": "27D2AEBD-9426-F111-88C3-48F17FC26F81",
+    "code": "0078981",
+    "cname": "經銷測試",
+    "sname": "",
+    "companyID": "",
+    "personInCharge": null,
+    "city": "新北市",
+    "area": "汐止區",
+    "zipCode": "221411",
+    "address": "新台五路一段112號",
+    "cityTel": "",
+    "cityFax": null,
+    "phone": "111111",
+    "homePhone": "222222",
+    "mobile": "0912345888",
+    "email": "mwmonline@test.com.tw",
+    "isVip": true,
+    "vipCode": "1231242211",
+    "birthday": "1988-01-20",
+    "orderDateTime": "2026-06-09",
+    "memo": "備註",
+    "moneyMemo": "付款",
+    "paymentMethod": "",
+    "totalPaymentAmount": "90605",
+    "showConfirmedAmount": true,
+    "confirmedAmountLabel": "新增前請再三確定輸入是否正確，送出後此訂單商品將無法修改!!",
+    "confirmedAmount": "0",
+    "confirmedAmountSettingTitle": "fsdafsd",
+    "products": [
+  	{
+  	  "unid": "D4E7CA29-8B26-F111-88C3-48F17FC26F81",
+  	  "code": "A01-0001",
+  	  "cname": "國語週刊基礎版",
+  	  "serveralYears": "1.5",
+  	  "serveralissues": "27",
+  	  "periodFrom": "100",
+  	  "periodTo": "200",
+  	  "periodTotal": "100",
+  	  "price": "54555",
+  	  "reSubscriber": false,
+  	  "reSubscriberValues": "",
+  	  "waitSend": true,
+  	  "waitSendMonth": "1"
+  	},
+  	{
+  	  "unid": "EBEDAF30-8B26-F111-88C3-48F17FC26F81",
+  	  "code": "A01-0002",
+  	  "cname": "國語週刊小學版",
+  	  "serveralYears": "2.5",
+  	  "serveralissues": "130",
+  	  "periodFrom": "100",
+  	  "periodTo": "200",
+  	  "periodTotal": "100",
+  	  "price": "11250",
+  	  "reSubscriber": false,
+  	  "reSubscriberValues": "",
+  	  "waitSend": true,
+  	  "waitSendMonth": "2"
+  	},
+  	{
+  	  "unid": "FB4ED754-8B26-F111-88C3-48F17FC26F81",
+  	  "code": "A01-0003",
+  	  "cname": "幼兒月刊 BB 版",
+  	  "serveralYears": "1-24",
+  	  "serveralissues": "0",
+  	  "periodFrom": "1",
+  	  "periodTo": "24",
+  	  "periodTotal": "23",
+  	  "price": "24800",
+  	  "reSubscriber": false,
+  	  "reSubscriberValues": "",
+  	  "waitSend": true,
+  	  "waitSendMonth": "4"
+  	}
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

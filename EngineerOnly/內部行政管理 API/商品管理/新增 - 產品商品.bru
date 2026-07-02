@@ -1,0 +1,32 @@
+meta {
+  name: 新增 - 產品商品
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{APIURL}}api/Products/install
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "code":"B05013333",
+    "cName":"萌科學第一輯（點讀版本）(3冊)1123213321",
+    "sName":"全套 3 冊 / 點讀版",
+    "ProductClassID":"3953A538-A722-F111-88C2-48F17FC26F81",
+    "shippingType":"3A58433E-F36B-1410-8059-0037FAAAFE78",
+    "remark":"afeef",
+    "productCost":{
+      "Pricelist_internal":1200,
+      "Price_Selling":960,
+      "Price_unit":175
+    },
+    "operatorID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

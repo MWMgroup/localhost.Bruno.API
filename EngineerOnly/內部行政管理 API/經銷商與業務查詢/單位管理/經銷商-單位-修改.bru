@@ -1,0 +1,28 @@
+meta {
+  name: 經銷商-單位-修改
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{APIURL}}api/DealerDEPT/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid": "8318433E-F36B-1410-805D-0037FAAAFE78",
+    "code": "1234",
+    "cname": "我是拿來測試",
+    "sname": "行銷部",
+    "orderBy": 0,
+    "memo": "備註說明,最多 800 字",
+    "nowUserID": "admin",
+    "operatorID": "admin"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

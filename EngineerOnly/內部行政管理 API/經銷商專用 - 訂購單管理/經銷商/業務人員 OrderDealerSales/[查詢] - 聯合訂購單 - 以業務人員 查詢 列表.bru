@@ -1,0 +1,35 @@
+meta {
+  name: [查詢] - 聯合訂購單 - 以業務人員 查詢 列表
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{APIURL}}api/OrderDealerSales/Query?dealerID=B1AFE16B-7522-F111-88C2-48F17FC26F81&pageNumber=1&pageSize=100&orderBy=number&orderDir=asc
+  body: json
+  auth: inherit
+}
+
+params:query {
+  dealerID: B1AFE16B-7522-F111-88C2-48F17FC26F81
+  pageNumber: 1
+  pageSize: 100
+  orderBy: number
+  orderDir: asc
+  ~searchText: 
+}
+
+body:json {
+  {
+    "dealer_unid":"B1AFE16B-7522-F111-88C2-48F17FC26F81",
+    "pageNumber":1,
+    "pageSize":10,
+    "searchText":"",
+    "orderBy":"updDateTime",
+    "orderDir":"DESC"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

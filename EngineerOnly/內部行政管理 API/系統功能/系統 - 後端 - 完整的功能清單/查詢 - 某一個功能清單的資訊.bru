@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 某一個功能清單的資訊
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{APIURL}}api/FunMenu/Query?name=HRMgmt
+  body: json
+  auth: inherit
+}
+
+params:query {
+  name: HRMgmt
+}
+
+settings {
+  encodeUrl: true
+}

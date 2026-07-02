@@ -1,0 +1,22 @@
+meta {
+  name: 修改檔案名稱
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{APIURL}}api/DirectoryFiles/Rename
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "path":"己經分析結果/11503(221)/無法分析訂單_1.png",
+    "newName":"DD814119.png"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

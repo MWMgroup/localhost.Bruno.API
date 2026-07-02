@@ -1,0 +1,23 @@
+meta {
+  name: 修改 - 銷售群組產品 - 數量
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/productsQuantitylimitUPD
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"2F19433E-F36B-1410-805D-0037FAAAFE78",
+    "QuantityLimit":1,
+    "userID":"pochengTest"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

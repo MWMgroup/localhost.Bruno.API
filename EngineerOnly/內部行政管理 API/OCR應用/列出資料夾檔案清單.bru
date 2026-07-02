@@ -1,0 +1,20 @@
+meta {
+  name: 列出資料夾檔案清單
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/DirectoryFiles/Query?subPath=己經分析結果/11447-610&notShow=.db,.json
+  body: none
+  auth: inherit
+}
+
+params:query {
+  subPath: 己經分析結果/11447-610
+  notShow: .db,.json
+}
+
+settings {
+  encodeUrl: true
+}

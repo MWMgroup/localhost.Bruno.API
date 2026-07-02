@@ -1,0 +1,26 @@
+meta {
+  name: 經銷商 - 登入 - 帳號密碼來登入
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{APIURL}}api/mwmAdmin/Login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+     "loginID":"10992155",
+     "loginPWD":"c8ca6341b098503c0bb9242d89c5536660ef480e303224fb5cbac278425b0b7d",
+     "deviceType":"Desktop",
+     "userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+     "IPAddress":"::ffff:127.0.0.1",
+     "serviceType":"1" //0 = 國語週刊同仁 , 1=經銷商
+  }
+}
+
+settings {
+  encodeUrl: true
+}

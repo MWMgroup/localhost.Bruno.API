@@ -1,0 +1,15 @@
+meta {
+  name: 查詢-取得現有年月第幾張單了
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/Cashier/viewOrderYMNumber
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

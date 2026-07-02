@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 臺灣銀行
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{APIURL}}api/sysPARA/TaiwanBankQuery?searchText=兆豐銀行內湖
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchText: 兆豐銀行內湖
+}
+
+settings {
+  encodeUrl: true
+}

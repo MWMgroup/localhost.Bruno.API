@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 以縣市區域代碼
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/sysPARA/AreaIDQuery?areaID=110
+  body: none
+  auth: inherit
+}
+
+params:query {
+  areaID: 110
+}
+
+settings {
+  encodeUrl: true
+}

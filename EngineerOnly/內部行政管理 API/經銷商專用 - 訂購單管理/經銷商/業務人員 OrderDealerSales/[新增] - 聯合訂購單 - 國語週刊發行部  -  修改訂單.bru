@@ -1,0 +1,135 @@
+meta {
+  name: [新增] - 聯合訂購單 - 國語週刊發行部  -  修改訂單
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/mwmOrderDealerSales/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid": "80587B16-56C5-48E8-BD23-C629359C4EDD",
+    "nowDateTime": "2026-06-13 12:31:42",
+    "updDateTime": "2026-06-24 02:47:29",
+    "userID": "15719563",
+    "dealer_UNID": "B1AFE16B-7522-F111-88C2-48F17FC26F81",
+    "dealerSales_UNID": "BF3B1743-8181-45B2-91E1-FC4E038C1778",
+    "Consumer_Type": "27D2AEBD-9426-F111-88C3-48F17FC26F81",
+    "code": "0712109",
+    "cname": "蔡宗翰",
+    "sname": "",
+    "companyID": "",
+    "personInCharge": null,
+    "city": "新北市",
+    "area": "汐止區",
+    "zipCode": "221411",
+    "address": "新台五路一段112號",
+    "cityTel": "",
+    "cityFax": null,
+    "phone": "",
+    "homePhone": "",
+    "mobile": "0911888999",
+    "email": "mwmonline@test.com.tw",
+    "isVip": false,
+    "vipCode": "",
+    "birthday": "1988-01-20",
+    "orderDateTime": "2026-06-13",
+    "memo": "測試訂單 0712109 - 訂購期別第九期，請送管理員代收。",
+    "moneyMemo": "付款方式：軟體付款，預計 2026/06/28。",
+    "paymentMethod": "",
+    "totalPaymentAmount": "47050",
+    "showConfirmedAmount": true,
+    "confirmedAmountLabel": "新增前再三確定，當本週訂單送交給總社後將無法再修改!!",
+    "confirmedAmount": "0",
+    "confirmedAmountSettingTitle": "fsdafsd",
+    "products": [
+      {
+        "unid": "D4E7CA29-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0001",
+        "cname": "國語週刊基礎版",
+        "calculation": 0,
+        "serveralYears": "1.5",
+        "serveralissues": "78",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "6750",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": false,
+        "waitSendMonth": "",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      },
+      {
+        "unid": "FB4ED754-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0003",
+        "cname": "幼兒月刊 BB 版",
+        "calculation": 1,
+        "serveralYears": "0",
+        "serveralissues": "0",
+        "periodFrom": "0",
+        "periodTo": "0",
+        "periodTotal": "0",
+        "price": "0",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": false,
+        "waitSendMonth": "",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": {
+          "mainKey": "1-24",
+          "totalMoney": 24800,
+          "splitAmount1": 18000,
+          "splitAmount2": 6800,
+          "batches": [
+            {
+              "isFirstBatch": true,
+              "settingKey": "1-6",
+              "deliveryRocYear": "115/08/10"
+            },
+            {
+              "isFirstBatch": false,
+              "settingKey": "1-12",
+              "deliveryRocYear": "115/09/10"
+            },
+            {
+              "isFirstBatch": false,
+              "settingKey": "1-24",
+              "deliveryRocYear": "115/10/10"
+            }
+          ]
+        }
+      },
+      {
+        "unid": "99FE8C9A-8B26-F111-88C3-48F17FC26F81",
+        "code": "A01-0005",
+        "cname": "幼兒月刊成長版",
+        "calculation": 0,
+        "serveralYears": "2.5",
+        "serveralissues": "30",
+        "periodFrom": "100",
+        "periodTo": "200",
+        "periodTotal": "100",
+        "price": "15500",
+        "reSubscriber": false,
+        "reSubscriberValues": "",
+        "waitSend": false,
+        "waitSendMonth": "",
+        "continueAfterSend": false,
+        "continueAfterSendValues": "",
+        "shipping": null
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

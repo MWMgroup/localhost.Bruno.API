@@ -1,0 +1,21 @@
+meta {
+  name: [新增] - 聯合訂購單 - 將訂單送到總社出納結帳
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{APIURL}}api/OrderDealerSales/OrderCheckout
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+  	"dealerSales_UNID":"68DB50B8-FF2C-F111-88C4-48F17FC26F81" //業務人員代碼
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 以地址查到其他縣市
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{APIURL}}api/sysPARA/TaiwanAddress?Query=南安路
+  body: none
+  auth: inherit
+}
+
+params:query {
+  Query: 南安路
+}
+
+settings {
+  encodeUrl: true
+}

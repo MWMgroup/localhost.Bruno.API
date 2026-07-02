@@ -1,0 +1,35 @@
+meta {
+  name: 修改經銷商
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{APIURL}}api/Dealer/upd
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid": "81E5F8D1-6922-F111-88C2-48F17FC26F81",
+    "nowDateTime": "03/18/2026 09:28:52",
+    "updDateTime": "2026-05-25 08:26:42",
+    "userID": "pocheng",
+    "code": "102",
+    "cname": "久弘文化事業有限公司",
+    "sname": "久弘文化",
+    "companyID": "12622067",
+    "personInCharge": "林谷香",
+    "city": "臺中市",
+    "area": "大里區",
+    "address": "新里里永隆一街82號3樓",
+    "cityTel": null,
+    "cityFax": null,
+    "memo": "臺中市大里區新里里永隆一街82號3樓afefe"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

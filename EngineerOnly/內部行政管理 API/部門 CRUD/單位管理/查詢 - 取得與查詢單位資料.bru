@@ -1,0 +1,21 @@
+meta {
+  name: 查詢 - 取得與查詢單位資料
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/mwmDEPT/Query?pageNumber=1&pageSize=10
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 10
+  ~searchText: 王小明
+}
+
+settings {
+  encodeUrl: true
+}

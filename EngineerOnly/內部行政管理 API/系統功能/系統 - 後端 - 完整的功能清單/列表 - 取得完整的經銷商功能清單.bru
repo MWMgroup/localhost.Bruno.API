@@ -1,0 +1,15 @@
+meta {
+  name: 列表 - 取得完整的經銷商功能清單
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/FunMenu/Dealerlist
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: 新增-新增一筆新的收款單號
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/Cashier/insert
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "receiptNo":"11505031",
+    "rocYearMonth":"11505",
+    "rocSerial":31,
+    "rocYear":115,
+    "weekOfYear":22,
+    "receiptDateRoc":"115/03/18",
+    "dealerUnid":"A1B2C3D4-1234-5678-9ABC-DEF012345678",
+    "dealerCname":"宏達電子",
+    "userID":"pocheng"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

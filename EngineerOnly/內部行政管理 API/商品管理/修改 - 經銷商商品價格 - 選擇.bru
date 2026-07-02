@@ -1,0 +1,43 @@
+meta {
+  name: 修改 - 經銷商商品價格 - 選擇
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerSavePriceAmount
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"D4E7CA29-8B26-F111-88C3-48F17FC26F81",
+    "operatorID":"admin",
+    "calculation":1,
+    "overrides":[
+      {
+        "select":"1-24",
+        "year":1,
+        "installments":null,
+        "perunit":24800
+      },
+      {
+        "select":"25-48",
+        "year":1,
+        "installments":null,
+        "perunit":24800
+      },
+      {
+        "select":"49-72",
+        "year":0.5,
+        "installments":null,
+        "perunit":12800
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

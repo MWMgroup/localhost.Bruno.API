@@ -1,0 +1,19 @@
+meta {
+  name: 國語週刊專用 - 查詢 - 取得特定人員資訊
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/mwmAdmin/userinfo?ID=2EBE6499-002D-F111-88C4-48F17FC26F81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ID: 2EBE6499-002D-F111-88C4-48F17FC26F81
+}
+
+settings {
+  encodeUrl: true
+}

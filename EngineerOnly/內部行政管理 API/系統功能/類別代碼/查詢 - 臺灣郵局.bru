@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 臺灣郵局
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{APIURL}}api/sysPARA/Taiwanpostoffice?searchText=新興郵局
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchText: 新興郵局
+}
+
+settings {
+  encodeUrl: true
+}

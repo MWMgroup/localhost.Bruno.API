@@ -1,0 +1,15 @@
+meta {
+  name: 查詢 - 取得所有單位資料
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{APIURL}}api/mwmDEPT/alllist
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

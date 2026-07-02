@@ -1,0 +1,22 @@
+meta {
+  name: 搬檔案
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{APIURL}}api/DirectoryFiles/Query
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+     "sourcePath":"尚未分析圖示/order.pdf",
+     "destinationPath":"己經分析結果"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,35 @@
+meta {
+  name: 修改 - 修改指定功能清單
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/FunMenu/update
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "primaryID": 14,
+    "secondaryID": 2,
+    "level": 2,
+    "menuTitle": "員工基本資料",
+    "htmlURL": "/EmpProfile",
+    "htmlTitle": null,
+    "htmlTarget": null,
+    "iconClass": "pli-alligator",
+    "badgeClass": null,
+    "serviceTitle": "歡迎使用員工基本資料管理。",
+    "serviceMemo": "集中呈現所有員工基本資料、聯絡方式、部門與職務資訊。向下可查看員工清冊與個人資料連結，方便快速查詢。",
+    "fullPathName": "內部行政 -   人事管理 -     員工基本資料",
+    "hierarchyPath": "1 > 2 > 14",
+    "sortOrder": 10,
+    "isShow": true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

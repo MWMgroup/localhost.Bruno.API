@@ -1,0 +1,15 @@
+meta {
+  name: 列出 OCR 根目錄
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/DirectoryFiles/Query
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

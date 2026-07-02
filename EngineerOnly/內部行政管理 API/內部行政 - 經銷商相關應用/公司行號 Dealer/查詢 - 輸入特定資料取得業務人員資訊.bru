@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 輸入特定資料取得業務人員資訊
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{APIURL}}api/DealerSales/QueryByName?name=徐國偉
+  body: none
+  auth: inherit
+}
+
+params:query {
+  name: 徐國偉
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,23 @@
+meta {
+  name: 查詢檔案
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{APIURL}}api/DirectoryFiles/Search?keyword=P532673&matchMode=suffix
+  body: none
+  auth: inherit
+}
+
+params:query {
+  keyword: P532673
+  matchMode: suffix
+  ~matchMode: exact
+  ~matchMode: prefix 
+  ~matchMode: contains
+}
+
+settings {
+  encodeUrl: true
+}

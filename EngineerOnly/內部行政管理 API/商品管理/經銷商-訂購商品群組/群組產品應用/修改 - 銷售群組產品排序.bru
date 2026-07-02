@@ -1,0 +1,23 @@
+meta {
+  name: 修改 - 銷售群組產品排序
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/productsOrderbyUPD
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"8579423C-AB22-F111-88C2-48F17FC26F81",
+    "orderby":1,
+    "userID":"90A65350-DA21-F111-88C2-48F17FC26F81"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

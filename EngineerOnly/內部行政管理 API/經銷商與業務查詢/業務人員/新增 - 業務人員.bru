@@ -1,0 +1,55 @@
+meta {
+  name: 新增 - 業務人員
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/DealerSales/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "mode": "insert",
+    "dealerUNID": "9BE4DD64-DF21-F111-88C2-48F17FC26F81",
+    "salesUNID": null,
+    "deptUNID": "651A433E-F36B-1410-805D-0037FAAAFE78",
+    "cname": "余建至",
+    "sname": "",
+    "ename": "",
+    "code": "231255",
+    "jobTitle": "",
+    "contactType": null,
+    "region": "",
+    "managerUNID": null,
+    "gender": 1,
+    "birth": null,
+    "zipCode": "",
+    "city": "",
+    "area": "",
+    "address": "",
+    "roleUNID": "B891433E-F36B-1410-805C-0037FAAAFE78",
+    "identityType": null,
+    "identityID": "",
+    "cityTel": "",
+    "mobile": "",
+    "email": "",
+    "emyContact": "",
+    "emyContactPhone": "",
+    "emyContactPhone2": "",
+    "emyContactRelation": "",
+    "remark": "",
+    "isManager": false,
+    "isActive": true,
+    "isResign": false,
+    "resignDate": null,
+    "resignReason": "",
+    "operatorID": "53751162"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

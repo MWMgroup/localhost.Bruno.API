@@ -1,0 +1,25 @@
+meta {
+  name: 修改 - 功能清單排序
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{APIURL}}api/FunMenu/reorder
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "items": [
+        { "primaryID": 87, "sortOrder": 10 },
+        { "primaryID": 88, "sortOrder": 20 },
+        { "primaryID": 92, "sortOrder": 30 }
+      ]
+    }
+}
+
+settings {
+  encodeUrl: true
+}

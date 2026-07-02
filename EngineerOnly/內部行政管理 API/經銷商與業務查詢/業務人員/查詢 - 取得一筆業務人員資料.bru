@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 取得一筆業務人員資料
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{APIURL}}api/DealerSales/view?ID=0C95433E-F36B-1410-805C-0037FAAAFE78
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ID: 0C95433E-F36B-1410-805C-0037FAAAFE78
+}
+
+settings {
+  encodeUrl: true
+}

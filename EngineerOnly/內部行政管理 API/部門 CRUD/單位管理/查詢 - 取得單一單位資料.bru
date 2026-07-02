@@ -1,0 +1,19 @@
+meta {
+  name: 查詢 - 取得單一單位資料
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/mwmDEPT/single?ID=10B3B55F-D621-F111-88C2-48F17FC26F81
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ID: 10B3B55F-D621-F111-88C2-48F17FC26F81
+}
+
+settings {
+  encodeUrl: true
+}

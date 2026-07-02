@@ -1,0 +1,21 @@
+meta {
+  name: 經銷商 - 聯合訂購單 - 列表
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{APIURL}}api/Cashier/list?pageNumber=1&pageSize=10
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 10
+  ~searchText: 11506002
+}
+
+settings {
+  encodeUrl: true
+}

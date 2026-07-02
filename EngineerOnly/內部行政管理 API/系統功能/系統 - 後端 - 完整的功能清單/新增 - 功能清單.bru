@@ -1,0 +1,36 @@
+meta {
+  name: 新增 - 功能清單
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/FunMenu/create
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+  				"primaryID": 0,
+  				"secondaryID": 51,
+  				"level": 0,
+  				"menuTitle": "工具222",
+  				"htmlURL": "",
+  				"htmlTitle": "",
+  				"htmlTarget": "",
+  				"iconClass": "pli-gear",
+  				"badgeClass": "",
+  				"serviceTitle": "",
+  				"serviceMemo": "系統工具類",
+  				"fullPathName": "",
+  				"hierarchyPath": "",
+  				"sortOrder": 100,
+  				"isShow": true,
+  				"createType": "sub"
+  			}
+}
+
+settings {
+  encodeUrl: true
+}

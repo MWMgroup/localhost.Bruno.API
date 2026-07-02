@@ -1,0 +1,22 @@
+meta {
+  name: [查詢] - 聯合訂購單 - 以業務人員身份 - 單一訂單內容
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{APIURL}}api/OrderDealerSales/View
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "dealer_unid":"B1AFE16B-7522-F111-88C2-48F17FC26F81",
+      "unid":"2E7407A4-FC59-4C03-AE1A-0ECEA6BF43CB"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

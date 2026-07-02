@@ -1,0 +1,30 @@
+meta {
+  name: 修改 - 單位資料
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{APIURL}}api/mwmDEPT/update
+  body: json
+  auth: inherit
+}
+
+params:query {
+  ~searchText: 會計部
+}
+
+body:json {
+  {
+      "unid": "10b3b55f-d621-f111-88c2-48f17fc26f81",
+      "code": "001",
+      "cname": "執行長室",
+      "sname": "執行長",
+      "operatorID": "POCHENG",
+      "memo":"123123faafdsafdsafdsfadsdfsa"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,22 @@
+meta {
+  name: 列表 - 現有經銷商所有商品
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{APIURL}}api/Products/Dealerlist?pageNumber=1&pageSize=50&Query=B1401
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 50
+  Query: B1401
+  ~unid: FB4ED754-8B26-F111-88C3-48F17FC26F81
+}
+
+settings {
+  encodeUrl: true
+}

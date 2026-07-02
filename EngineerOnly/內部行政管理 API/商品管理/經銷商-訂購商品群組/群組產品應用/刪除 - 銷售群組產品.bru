@@ -1,0 +1,21 @@
+meta {
+  name: 刪除 - 銷售群組產品
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{APIURL}}api/Products/DealerGroupSalesSetting/productsDEL
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "unid":"E219433E-F36B-1410-805D-0037FAAAFE78"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
